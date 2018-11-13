@@ -32,9 +32,9 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "1317BCEB218C50D100D6D095"
-               BuildableName = "web3swiftTests.xctest"
-               BlueprintName = "web3swiftTests"
+               BlueprintIdentifier = "139751B6219AF76D0044D2B0"
+               BuildableName = "Tests.xctest"
+               BlueprintName = "Tests"
                ReferencedContainer = "container:web3swift.xcodeproj">
             </BuildableReference>
          </TestableReference>
