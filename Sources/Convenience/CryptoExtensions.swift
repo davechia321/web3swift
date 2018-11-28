@@ -13,7 +13,7 @@ import Foundation
  Scrypt function. Used to generate derivedKey from password, salt, n, r, p
  */
 public func scrypt(password: String, salt: Data, length: Int, N: Int, R: Int, P: Int) -> Data? {
-    guard let deriver = try? Scrypt(password: Array(password.utf8), salt: salt.bytes, dkLen: length, N: N, r: R, p: P) else { return nil }
+    guard let deriver = try? OldScrypt(password: Array(password.utf8), salt: salt.bytes, dkLen: length, N: N, r: R, p: P) else { return nil }
     guard let result = try? deriver.calculate() else { return nil }
     return Data(result)
 }
@@ -41,7 +41,7 @@ enum ScryptError: Error {
 }
 
 /// Implementation of the scrypt key derivation function.
-private class Scrypt {
+private class OldScrypt {
     enum Error: Swift.Error {
         case invalidPassword
         case invalidSalt
